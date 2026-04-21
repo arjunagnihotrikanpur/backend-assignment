@@ -1,0 +1,52 @@
+# 🔒 Environment variables
+.env
+.env.*
+!.env.example
+
+# 📦 Node modules
+node_modules/
+
+# 📝 Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 📁 Build / Output
+dist/
+build/
+
+# 🧪 Coverage
+coverage/
+
+# 🗃️ Runtime files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# 💻 OS files
+.DS_Store
+Thumbs.db
+
+# 🧠 IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🧾 Misc
+*.tgz
+*.gz
+*.zip
+
+# 🔐 Optional: Ignore local database files (if any)
+*.sqlite
+*.db
+
+# 🐳 Docker (if you add later)
+docker-compose.override.yml
+
+# 📊 Debug
+*.stackdump
